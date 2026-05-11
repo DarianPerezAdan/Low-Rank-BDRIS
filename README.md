@@ -50,16 +50,20 @@ pip install -r requirements.txt
 
 ## Reproducing the figures with pre-trained models
 
-A subset of the trained models and channel datasets used in the paper is
-hosted at [link to be added]. Place the provided files in
-`./TrainingDataRepo/` to skip the channel generation, dataset preparation,
-and training steps and reproduce Figures 4 and 5 directly. The released
-package contains:
+The trained models and channel datasets used in the paper are hosted at
+Zenodo:
 
-- `PaperWCL_sim.mat`: channel realizations for the simulation setup.
-- `Dataset_M_10_N_30_K_5_Ntx_2_realiz_100000_self_supervised.pt`: PyTorch
-  dataset built from the above.
-- Trained checkpoints for Figure 4 (full-rank, low-rank, and the
+> [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20123546.svg)](https://doi.org/10.5281/zenodo.20123546)
+
+Download the archive and place its contents in the repository root to skip
+the channel generation, dataset preparation, and training steps and
+reproduce Figures 4 and 5 directly. The released package contains:
+
+- `PaperWCL_sim.mat`: 1000 channel realizations used to evaluate the figures.
+- `paperWCL.mat`: 100,000 channel realizations used as the training set.
+- `TrainingDataRepo/`: contains the PyTorch dataset
+  (`Dataset_M_10_N_30_K_5_Ntx_2_realiz_100000_self_supervised.pt`) and the
+  trained checkpoints for Figure 4 (full-rank, low-rank, and the
   no-curriculum baseline) and Figure 5 (low-rank with
   $\lambda \in \{0, 0.1, 0.3, 0.5, 0.7\}$).
 
