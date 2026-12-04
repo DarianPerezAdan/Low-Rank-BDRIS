@@ -136,6 +136,19 @@ N=60 or N=90), update the value in three files:
 
 Then regenerate the dataset and retrain.
 
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@article{PerezAdan2026Fairness,
+  author  = {P{\'e}rez-Ad{\'a}n, Darian and Pereira-Ruis{\'a}nchez, Dariel and Fresnedo, {\'O}scar and Santamaria, Ignacio and Castedo, Luis and Thompson, John S.},
+  title   = {Fairness-Aware Low-Rank {BD-RIS} Design via Curriculum Self-Supervised Learning},
+  journal = {IEEE Wireless Communications Letters},
+  year    = {2026}
+}
+```
+
 ## License
 
 Released under the MIT License (see `LICENSE`).
